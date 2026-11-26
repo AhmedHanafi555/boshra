@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#e8789a">
+<title>بشرى | رفيق الدورة والخصوبة</title>
+<meta name="theme-color" content="#e75480">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="بشرى">
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI1MTIiIGhlaWdodD0iNTEyIj48cmVjdCB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgcng9IjExMCIgZmlsbD0iI2U3NTQ4MCIvPjx0ZXh0IHg9IjUwJSIgeT0iNTglIiBmb250LXNpemU9IjI4MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZG9taW5hbnQtYmFzZWxpbmU9Im1pZGRsZSI+8J+MuDwvdGV4dD48L3N2Zz4=">
+
+<style>
+:root{--bg:#fff5f8;--card:#fff;--rose:#e8789a;--rose2:#f4a6bd;--deep:#a8325a;--soft:#fde3ec;--ink:#4a2433;--mute:#9b7584;--peak:#d6336c;--fert:#f7a8c2;--ov:#7b2cbf;--per:#ef6351;--test:#2f9e8f}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Naskh Arabic","Noto Sans Arabic",Tahoma,sans-serif;line-height:1.6;padding-bottom:90px}
+header{background:linear-gradient(160deg,#f08aa9,#c94b78);color:#fff;padding:22px 20px 40px;border-radius:0 0 32px 32px;text-align:center}
+header h1{margin:0;font-size:28px}header p{margin:4px 0 0;opacity:.9;font-size:14px}
+main{padding:0 14px;margin-top:-24px}
+.card{background:var(--card);border-radius:22px;padding:18px;margin-bottom:14px;box-shadow:0 6px 20px rgba(200,80,120,.12)}
+h2{margin:0 0 12px;font-size:18px;color:var(--deep)}
+label{display:block;font-weight:600;margin:12px 0 6px;font-size:15px}
+input[type=date],input[type=number]{width:100%;font:inherit;font-size:18px;padding:14px;border:2px solid var(--soft);border-radius:16px;background:#fffafb;color:var(--ink);min-height:56px;text-align:center}
+input:focus{outline:none;border-color:var(--rose)}
+.btn{display:block;width:100%;border:0;border-radius:18px;padding:16px;font:inherit;font-size:18px;font-weight:700;color:#fff;background:linear-gradient(135deg,#ef7fa0,#d6457a);margin-top:16px;min-height:56px;box-shadow:0 6px 14px rgba(214,69,122,.3)}
+.btn.alt{background:var(--soft);color:var(--deep);box-shadow:none;margin-top:10px}
+.err{color:#c0392b;font-weight:600;margin-top:10px;min-height:1px}
+.hero{text-align:center;background:linear-gradient(160deg,#fff,#ffeaf1)}
+.hero .big{font-size:56px;font-weight:800;color:var(--peak);line-height:1.1;margin:6px 0}
+.hero .lbl{font-size:15px;color:var(--mute)}.hero .msg{font-size:19px;font-weight:700;margin:6px 0}
+.pill{display:inline-block;background:var(--soft);color:var(--deep);border-radius:99px;padding:6px 14px;font-size:14px;font-weight:600;margin:4px 3px}
+.state-now{background:linear-gradient(160deg,#ffe0ec,#ffc4d9)}
+.warn{background:#fff1e6}
+.cal-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+.cal-head button{width:48px;height:48px;border:0;border-radius:50%;background:var(--soft);color:var(--deep);font-size:22px}
+.cal-head b{font-size:18px}
+.grid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center}
+.wd{font-size:12px;color:var(--mute);font-weight:700;padding:4px 0}
+.day{aspect-ratio:1;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:600;position:relative}
+.day.today{outline:2px solid var(--deep);outline-offset:-2px}
+.day.bleed{background:#fbd0c9;color:#7a2a1f}
+.day.fert{background:var(--fert);color:#5a1230}.day.peak{background:var(--peak);color:#fff}
+.day.ov{background:var(--ov);color:#fff}.day.per{background:var(--per);color:#fff}.day.test{background:var(--test);color:#fff}
+.legend{display:flex;flex-wrap:wrap;gap:8px 14px;margin-top:14px;font-size:13px}
+.legend i{display:inline-block;width:14px;height:14px;border-radius:5px;vertical-align:middle;margin-inline-start:5px}
+.row{display:flex;justify-content:space-between;gap:10px;padding:12px 0;border-bottom:1px dashed var(--soft)}
+.row:last-child{border:0}.row span:first-child{color:var(--mute)}.row b{text-align:left}
+.hist{display:flex;justify-content:space-between;align-items:center;padding:12px;background:#fff7fa;border-radius:14px;margin-bottom:8px}
+.hist button{border:0;background:none;color:var(--per);font-size:15px;font-weight:700;padding:10px}
+.dua{text-align:center;color:var(--deep);font-weight:700;font-size:17px;padding:14px 10px 4px}
+.credit{text-align:center;color:var(--deep);opacity:.55;font-size:12px;padding:2px 10px 16px}
+nav{position:fixed;bottom:0;inset-inline:0;background:#fff;display:flex;box-shadow:0 -4px 18px rgba(200,80,120,.15);padding-bottom:env(safe-area-inset-bottom);z-index:5}
+nav button{flex:1;border:0;background:none;padding:10px 2px;font:inherit;font-size:12px;color:var(--mute);min-height:60px}
+nav button b{display:block;font-size:22px;font-weight:400}
+nav button.on{color:var(--deep);font-weight:700}
+.view{display:none}.view.on{display:block}
+details.info{border:1px solid #f3c6d4;border-radius:14px;padding:12px 14px;margin:10px 0;background:#fff7f9}
+details.info summary{cursor:pointer;font-weight:700;font-size:15px}
+details.info p{font-size:14px;line-height:1.9;margin-top:8px}
+details.info .note{margin-top:10px}
+.note{font-size:13px;color:var(--mute);margin-top:8px}
+
+:root{--navy:#1f2a5c}
+body{background:linear-gradient(180deg,#fff0f5,#fff7fa 300px,#fff5f8)}
+header{background:linear-gradient(160deg,#fff,#ffe3ee);color:var(--navy);padding:20px 16px 60px;position:relative;overflow:hidden;border-bottom:3px solid #f4a6bd}
+header h1{font-size:32px;color:var(--navy)}header h1 span{color:var(--peak)}header p{color:var(--deep);opacity:1;font-weight:600}
+header .h1{position:absolute;top:10px;inset-inline-start:12px;font-size:34px;color:#f08aa9;transform:rotate(-12deg)}
+header .h2{position:absolute;top:18px;inset-inline-end:14px;font-size:24px;color:#f4a6bd;transform:rotate(10deg)}
+.sub{display:inline-block;background:#fff;border:1.5px solid #f4a6bd;color:var(--deep);border-radius:99px;padding:4px 16px;font-size:13px;font-weight:700;margin-top:8px}
+.ic{--c:#e8789a;--bgc:#fff;background:var(--bgc);border:2px solid var(--c);border-radius:20px;padding:14px;margin-bottom:14px;box-shadow:0 4px 14px rgba(200,80,120,.1)}
+.ic>h3{margin:0 0 10px;font-size:18px;color:var(--c);display:flex;align-items:center;gap:10px}
+.ic>h3 .n{flex:none;width:34px;height:34px;border-radius:50%;background:var(--c);color:#fff;display:flex;align-items:center;justify-content:center;font-size:18px}
+.ic>h3 small{display:block;font-size:12px;color:var(--mute);font-weight:600}
+.g{--c:#2f9e5a;--bgc:#f3fbf5}.b{--c:#3a78c9;--bgc:#f1f6ff}.p{--c:#7b4fc2;--bgc:#f7f3ff}.o{--c:#e07b22;--bgc:#fff8f0}.k{--c:#d6336c;--bgc:#fff3f7}.t{--c:#16899a;--bgc:#f0fbfc}
+.strip{display:flex;height:34px;border-radius:12px;overflow:hidden;margin:10px 0 4px;box-shadow:inset 0 0 0 1px #f3c6d4}
+.strip div{display:flex;align-items:center;justify-content:center;font-size:11px;color:#fff;font-weight:700;min-width:0;overflow:hidden}
+.strip-l{display:flex;justify-content:space-between;font-size:11px;color:var(--mute);margin-bottom:8px}
+.tbl{width:100%;border-collapse:separate;border-spacing:0;border-radius:14px;overflow:hidden;font-size:14px;text-align:center}
+.tbl th{background:linear-gradient(135deg,#ef7fa0,#d6457a);color:#fff;padding:9px 4px;font-size:13px}
+.tbl td{padding:7px 4px;border-bottom:1px solid #fbe0ea;background:#fff}
+.tbl tr:nth-child(even) td{background:#fff7fa}
+.tbl tr.me td{background:#ffd3e2;font-weight:800;color:var(--deep);border-top:2px solid var(--peak);border-bottom:2px solid var(--peak)}
+.rule{background:#fff;border:2px dashed #f08aa9;border-radius:16px;padding:10px;text-align:center;font-weight:700;color:var(--navy);margin:10px 0}
+.rule b{color:var(--peak);font-size:20px}
+.cd{display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px dashed var(--soft)}
+.cd:last-child{border:0}.cd .dt{flex:0 0 38%;font-size:13px;color:var(--ink);font-weight:600}
+.bar{flex:1;height:14px;border-radius:9px;background:#f9dde7;overflow:hidden}.bar i{display:block;height:100%;border-radius:9px}
+.cd .tg{flex:0 0 26%;font-size:12px;font-weight:700;text-align:left}
+.mf{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.mf>div{border-radius:14px;padding:10px;font-size:13px;line-height:1.7}
+.mf .m{background:#fde6ea;border:1.5px solid #e4637d}.mf .f{background:#e3f5e8;border:1.5px solid #2f9e5a}
+.mf h4{margin:0 0 6px;font-size:14px;color:#fff;border-radius:9px;padding:4px 8px;text-align:center}
+.mf .m h4{background:#d6456a}.mf .f h4{background:#2f9e5a}
+.mf p{margin:0 0 7px}
+.ck{list-style:none;padding:0;margin:0}.ck li{padding:8px 0;border-bottom:1px dashed #cfe9ee;font-size:14px;display:flex;gap:8px}
+.ck li:before{content:"✔";flex:none;width:22px;height:22px;border-radius:50%;background:#2f9e5a;color:#fff;font-size:13px;display:flex;align-items:center;justify-content:center;margin-top:2px}
+.flag{border-radius:12px;padding:9px 12px;margin:6px 0;font-size:14px;line-height:1.7}
+.flag.ok{background:#e3f5e8;border:1.5px solid #2f9e5a}.flag.w{background:#fff1e0;border:1.5px solid #e07b22}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:6px 0}
+.two>div{border-radius:14px;padding:10px;font-size:13px;background:#fff;border:1.5px solid #f3c6d4;text-align:center}
+.two b{display:block;font-size:22px;color:var(--peak)}
+.dis{background:#fff;border:1.5px solid #f3c6d4;border-radius:14px;padding:10px 12px;font-size:12.5px;color:var(--mute);margin:12px 0}
+.hero{background:linear-gradient(160deg,#fff,#ffeaf1);border:2px solid #f4a6bd}
+main{position:relative;z-index:1}</style>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="icon" href="icon-192.png">
+</head>
+<body>
+<header><span class="h1">♥</span><span class="h2">♥</span><h1>🌸 <span>بشرى</span></h1><p>رفيقكم في رحلة الدورة والخصوبة</p><div class="sub">كل رقم هنا محسوب من دورتكم أنتم ✨</div></header>
+<main>
+<section class="view on" id="v-today"><div id="hero"></div><div id="mini"></div><div id="strip"></div><div id="freq"></div><div id="surv"></div></section>
+<section class="view" id="v-input">
+ <div class="card"><h2>📝 بيانات الدورة</h2>
+  <label for="d1">أول يوم في الدورة السابقة</label><input type="date" id="d1" value="2026-08-09">
+  <label for="d2">أول يوم في الدورة الأخيرة</label><input type="date" id="d2" value="2026-09-01">
+  <label for="bl">عدد أيام النزيف</label><input type="number" id="bl" value="7" min="1" max="15" inputmode="numeric">
+  <label for="mn">أقصر دورة بالأيام (لو الدورة بتتغير، لو منتظمة سيبها فاضية)</label><input type="number" id="mn" min="20" max="45" inputmode="numeric" placeholder="مثلاً ٢٨">
+  <label for="mx">أطول دورة بالأيام</label><input type="number" id="mx" min="20" max="45" inputmode="numeric" placeholder="مثلاً ٣٠">
+  <details class="card" style="margin-top:12px;text-align:right"><summary style="cursor:pointer;font-weight:700">❓ مش فاهم يعني إيه الحاجات دي؟ اضغط هنا</summary>
+   <p class="note" style="margin-top:8px"><b>طول الدورة:</b> عدد الأيام من أول يوم نزيف لحد أول يوم النزيف اللي بعده. مثال: لو الدورة نزلت يوم ١ في الشهر واللي بعدها نزلت يوم ٢٩، يبقى طول الدورة ٢٨ يوم.</p>
+   <p class="note"><b>أول يوم في الدورة السابقة والأخيرة:</b> تاريخ أول يوم نزل فيه الدم في آخر دورتين، عشان التطبيق يعرف طول دورتكم منهم.</p>
+   <p class="note"><b>عدد أيام النزيف:</b> الدم بيفضل نازل كام يوم في المرة الواحدة، غالباً من ٣ لـ ٧ أيام.</p>
+   <p class="note"><b>أقصر وأطول دورة:</b> لو الدورة منتظمة (بتيجي كل نفس عدد الأيام) سيبوا الخانتين دول فاضيين. لو بتتغير، اكتبوا أقل عدد أيام حصل وأكتر عدد، زي ٢٨ و٣٠، والتطبيق هيحسب نطاق أوسع يغطي الاحتمالين.</p>
+   <p class="note"><b>التنبيهات:</b> زرار التنبيهات بينزّل ملف صغير، افتحوه واختاروا "إضافة للتقويم" والموبايل هيفكركم بالمواعيد المهمة.</p>
+  </details>
+  <div class="err" id="err"></div>
+  <button class="btn" id="calc">احسبوا مواعيدكم ✨</button>
+  <button class="btn alt" id="save">💾 احفظوا هذه الدورة في السجل</button>
+  <button class="btn" id="rem">⏰ نزّلوا التنبيهات على الموبايل</button>
+  <p class="note">لو سيبتم أقصر وأطول دورة فاضيين، الحساب يكون على الفرق بين الدورتين وبعدين على سجل دوراتكم المحفوظ. زرار التنبيهات بينزّل ملف صغير، افتحوه واختاروا "إضافة للتقويم" عشان الموبايل يفكركم بالمواعيد. البيانات محفوظة على جهازكم فقط.</p>
+ </div></section>
+<section class="view" id="v-cal"><div class="card">
+ <div class="cal-head"><button id="nx" aria-label="التالي">›</button><b id="mt"></b><button id="pv" aria-label="السابق">‹</button></div>
+ <div class="grid" id="grid"></div>
+ <div class="legend">
+  <span><i style="background:var(--fert)"></i>أيام الخصوبة</span><span><i style="background:var(--peak)"></i>أقوى الأيام</span>
+  <span><i style="background:var(--ov)"></i>الإباضة</span><span><i style="background:var(--per)"></i>الدورة القادمة</span>
+  <span><i style="background:var(--test)"></i>موعد التحليل</span><span><i style="background:#fbd0c9"></i>أيام النزيف</span></div>
+ <div class="note" id="caltip"></div>
+</div>
+<div class="ic k"><h3><span class="n">💗</span><span>فرص الحمل يوم بيوم<small>تقديرية، محسوبة من نافذة دورتكم</small></span></h3><div id="fertdays"></div></div></section>
+<section class="view" id="v-rep"><div id="tbl"></div><div class="ic b"><h3><span class="n">📋</span><span>التقرير الكامل</span></h3><div id="rep"></div></div></section>
+<section class="view" id="v-his"><div class="card"><h2>🗂️ سجل الدورات</h2><div id="hl"></div><div class="note" id="avgn"></div></div></section>
+<section class="view" id="v-info"><div id="doc"></div><div id="steps"></div><div class="ic o"><h3><span class="n">4</span><span>معتقدات خاطئة وحقائق علمية</span></h3><div class="mf">
+<div class="m"><h4>معتقدات خاطئة ✖</h4><p>بعض الأوضاع تزيد فرص الحمل.</p><p>الاستلقاء بعد الجماع أو رفع الساقين يساعد على الحمل.</p><p>الحمل لا يحدث إلا إذا كان الجماع في يوم الإباضة فقط.</p></div>
+<div class="f"><h4>حقائق علمية ✔</h4><p>لا يوجد وضع معين يضمن الحمل.</p><p>لا توجد أدلة علمية على أن الاستلقاء أو رفع الساقين يزيد الفرص.</p><p>يمكن أن يحدث الحمل لو كان الجماع قبل الإباضة بعدة أيام، مش يوم الإباضة بس.</p></div></div></div>
+<div class="card"><h2>📖 معلومات تهمكم</h2>
+<details class="info"><summary>🌟 إمتى بتبقى فرصة الحمل أعلى؟</summary>
+<p>أعلى فرصة بتكون في <b>اليومين اللي قبل التبويض</b>، مش يوم التبويض بس. ليه؟ عشان الحيوان المنوي يقدر يعيش كام يوم جوه الجسم، لكن البويضة بتعيش فترة قصيرة بعد ما تخرج.</p>
+<p>مثال لو الدورة ٢٨ يوم: التبويض بيكون حوالين اليوم ١٤، وأعلى يومين فرصة هما ١٢ و١٣، وفترة الخصوبة كلها حوالي ٦ أيام (من اليوم ٩ تقريباً).</p>
+<p>تعرفوا أيام التبويض إزاي؟ بحساب طول الدورة (تقديري، وبشرى بيحسبهولكم)، أو باختبار التبويض المنزلي (LH)، أو بملاحظة إفرازات شفافة ومطاطية زي زلال البيض.</p>
+<p class="note">مفيش يوم مضمون ١٠٠٪، وموعد التبويض بيختلف من مرة للتانية، خصوصاً لو الدورة مش منتظمة.</p></details>
+<details class="info"><summary>🤰 الدورة اتأخرت والاختبار إيجابي؟ احسبوا الحمل صح</summary>
+<p>أهم تاريخ هو <b>أول يوم في آخر دورة</b>: ده المرجع اللي بيتحسب منه عمر الحمل وموعد الولادة.</p>
+<p>موعد الولادة المتوقع = أول يوم في آخر دورة + ٢٨٠ يوم (٤٠ أسبوع).</p>
+<p>الحمل بيتقاس بالأسابيع أدق من الشهور: الأسبوع ٨ مثلاً هو بداية الشهر التاني.</p>
+<p class="note">دي حسبة تقريبية. تأكيد الحمل ومتابعته بيكون عند الطبيب وبالسونار.</p></details>
+<details class="info"><summary>🌷 أعراض الحمل المبكرة وإمتى تعملوا اختبار</summary>
+<p>في يوم الإخصاب نفسه <b>غالباً مفيش أي أعراض</b>: البويضة الملقحة بتحتاج من ٦ لـ ١٢ يوم عشان تنغرس في الرحم، وقبلها الجسم مبيديش علامات واضحة.</p>
+<p>العلامات المبكرة اللي ممكن تظهر: تعب وخمول، ألم أو ثقل في الثدي، مغص خفيف أسفل البطن، نقط دم بسيطة (دم انغراس)، غثيان، كثرة تبول، وتأخر الدورة، وهي أهم علامة.</p>
+<p>إمتى تعملوا اختبار؟ الاختبار المنزلي بعد ما الدورة تتأخر، ولو طلع سلبي والدورة منزلتش، عيدوا بعد كام يوم. تحليل الدم (Beta-hCG) أدق وبيكشف الحمل بدري.</p>
+<p><b>لازم دكتور فوراً لو في:</b> ألم قوي أسفل البطن خصوصاً في جنب واحد، نزيف شديد، دوخة أو إغماء. دي علامات محتاجة كشف بسرعة (زي الحمل خارج الرحم).</p>
+<p class="note">وممكن حمل يعدي من غير أي أعراض خالص، وده طبيعي ومش معناه إن مفيش حمل. الأعراض ممكن تتشابه مع اللي قبل الدورة، فالتأكيد دايماً بالاختبار.</p></details>
+<p class="note">المعلومات دي للتوعية بس ومش بديل عن الطبيب 🌷</p>
+</div></section>
+<div class="dis">⚠️ بشرى للتوعية والتقدير الحسابي فقط، ومش وسيلة لمنع الحمل، ومش بديل عن الطبيب. موعد التبويض بيختلف من دورة للتانية حتى لو الدورة منتظمة.</div><div class="dua">🤍 ربنا يرزقكم الذرية الصالحة قريب</div>
+<div class="credit">تطوير وتصميم: أحمد حنفي ✨</div>
+</main>
+<nav>
+ <button data-v="today" class="on"><b>🏠</b>اليوم</button><button data-v="input"><b>📝</b>البيانات</button>
+ <button data-v="cal"><b>📅</b>التقويم</button><button data-v="rep"><b>📋</b>التقرير</button><button data-v="his"><b>🗂️</b>السجل</button><button data-v="info"><b>📖</b>معلومات</button>
+</nav>
+<script>
+const $=id=>document.getElementById(id),DAY=864e5;
+const AD=s=>String(s).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);
+const MON=['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
+const SH=['سبت','أحد','إثن','ثلا','أرب','خمي','جمع'];
+const WD=['السبت','الأحد','الإثنين','الثلاثاء','الأربعاء','الخميس','الجمعة'];
+const parse=s=>{const[a,b,c]=s.split('-').map(Number);return Date.UTC(a,b-1,c)};
+const add=(t,n)=>t+n*DAY;
+const fmt=t=>{const d=new Date(t);return AD(d.getUTCDate())+' '+MON[d.getUTCMonth()]+' '+AD(d.getUTCFullYear())};
+const fmtW=t=>WD[(new Date(t).getUTCDay()+1)%7]+' '+fmt(t);
+const iso=t=>new Date(t).toISOString().slice(0,10);
+const now=new Date(),TODAY=Date.UTC(now.getFullYear(),now.getMonth(),now.getDate());
+function dw(n){n=Math.abs(n);if(n==1)return'يوم واحد';if(n==2)return'يومين';if(n>=3&&n<=10)return AD(n)+' أيام';return AD(n)+' يوماً'}
+let hist=[];try{hist=JSON.parse(localStorage.getItem('bushra_hist')||'[]')}catch(e){}
+let S=null,calM=null;
+function compute(){
+ const d1=parse($('d1').value||'x'),d2=parse($('d2').value||'x'),bl=parseInt($('bl').value);
+ if(!$('d1').value||!$('d2').value||!bl){return{e:'من فضلكم أدخلوا كل التواريخ وعدد أيام النزيف'}}
+ const len=Math.round((d2-d1)/DAY);
+ if(len<=0)return{e:'تاريخ الدورة الأخيرة لازم يكون بعد الدورة السابقة'};
+ let L=len,avg=false;
+ if(hist.length>=2){L=Math.round(hist.reduce((a,h)=>a+h.len,0)/hist.length);avg=true}
+ let mn=parseInt($('mn').value)||0,mx=parseInt($('mx').value)||0;
+ if(hist.length>=2){const lens=hist.map(h=>h.len);mn=mn||Math.min(...lens);mx=mx||Math.max(...lens)}
+ mn=mn||len;mx=mx||len;
+ if(mn>mx){const t=mn;mn=mx;mx=t}
+ if(mn<20||mx>45)return{e:'طول الدورة لازم يكون بين ٢٠ و٤٥ يوماً'};
+ const ov=add(d2,L-15);
+ return{d1,d2,bl,len,L,mn,mx,avg,s:d2,ov,ps:add(ov,-2),fs:add(d2,mn-18),fe:add(d2,mx-11),next:add(d2,L),next1:add(d2,mn),next2:add(d2,mx),test:add(ov,14),bend:add(d2,bl-1)};
+}
+function run(){
+ const r=compute();$('err').textContent=r.e||'';if(r.e)return false;
+ S=r;calM=new Date(TODAY).getUTCFullYear()*12+new Date(TODAY).getUTCMonth();
+ const m=new Date(S.ov);if(TODAY<S.s||TODAY>add(S.next,40))calM=m.getUTCFullYear()*12+m.getUTCMonth();
+ render();return true;
+}
+const DUA={
+ bleed:['ربنا يشفي ويعافي ويخلف عليكم خير 🌷','كل دورة بتقرّبكم خطوة للفرحة الكبيرة 🤍','صبركم جميل، وربنا بيحب الصابرين 🌸','رتّبوا على قد ما تقدروا، والأجر عند ربنا 🤲','جسدها بيستريح عشان يجهز لفرحة جاية 🌷'],
+ before:['جهزوا نفسكم، أيامكم الحلوة قربت 🌸','كل يوم بيقربكم من البشرى، اطمّنوا 🤍','الاستعداد نص النجاح: ناموا كويس وكلوا صح 🌷','ربنا كاتب ليكم الخير، بس في وقته 🤲','الطريق للفرحة بيمشي يوم بيوم، وأنتوا ماشيين صح 🌸'],
+ fertile:['دي أيامكم، ربنا يتممها على خير 🌟','أنتوا في أحلى أيام الشهر، متنسوش الدعاء 🤍','ربنا يرزقكم من حيث لا تحتسبوا 🌸','الفرحة ممكن تكون بدأت من يوم زي النهاردة 🌷','خدوا الأسباب وقلبكم على ربنا 🌟'],
+ wait:['فترة الانتظار صعبة، بس أنتوا أقوى منها 🤍','صبر جميل، وربنا مع الصابرين 🤲','اشتغلوا وانبسطوا وخلّوا الباقي على ربنا 🌸','كل يوم انتظار بيتكتب ليكم أجره 🤍','مهما كانت النتيجة، أنتوا عملتوا اللي عليكم 🌷'],
+ late:['القلب واقف معاكم، وربنا يجيب البشرى 🤍','يمكن تكون البشرى وصلت خلاص 🌸 متحمسين؟','يومين ويعرفوا بعض، ربنا يتمم بخير 🤲','مهما طال الانتظار، الفرحة بتستاهل 🌷']};
+function dua(ph,cd){const a=DUA[ph]||DUA.wait;return a[Math.abs(cd||0)%a.length]}
+function hero(){
+ const T=TODAY,s=S,cd=T-s.s>=0?Math.round((T-s.s)/DAY)+1:null;
+ let cls='hero',big='',lbl='',msg='',pills=[];
+ let ph='wait';
+ if(T<s.s){big='📅';msg='تاريخ الدورة الأخيرة لسه ما جاش';lbl='راجعوا التواريخ في صفحة البيانات'}
+ else if(T>=s.next){ph='late';const late=Math.round((T-s.next)/DAY);cls+=' warn';big=late?dw(late):'اليوم';
+  lbl=late?'تأخير عن الموعد المتوقع للدورة':'موعد الدورة المتوقع';
+  msg='لو الدورة نزلت، سجلوا أول يوم لها في صفحة البيانات لتحديث الحساب 🌷';
+  if(late>=1)pills.push('ممكن تعملوا اختبار منزلي، وربنا يجعله خير')}
+ else if(T<s.fs){ph=cd<=s.bl+2?'bleed':'before';const a=Math.round((s.fs-T)/DAY),b=Math.round((s.ps-T)/DAY);big=dw(a);lbl='فاضل على بداية أيام الخصوبة';
+  msg='فاضل '+dw(b)+' على أقوى الأيام';}
+ else if(T>=s.ps&&T<=s.ov){ph='fertile';cls+=' state-now';const k=Math.round((s.ov-T)/DAY);big='🌟';msg='أنتم الآن في أقوى أيام الخصوبة';
+  lbl=k?'فاضل '+dw(k)+' على يوم الإباضة':'اليوم هو يوم الإباضة المتوقع'}
+ else if(T<=s.fe){ph='fertile';cls+=' state-now';big='💗';
+  if(T<s.ps){msg='أنتم الآن داخل نافذة الخصوبة';lbl='فاضل '+dw(Math.round((s.ps-T)/DAY))+' على أقوى الأيام'}
+  else{msg='آخر يوم في نافذة الخصوبة';lbl='بعده تبدأ فترة الانتظار'}}
+ else{ph='wait';const t=Math.round((s.test-T)/DAY);big=dw(t);lbl='فاضل على موعد التحليل';
+  msg='انتهت أيام الخصوبة، ربنا يتمم بخير';pills.push('الدورة القادمة: '+fmt(s.next))}
+ if(cd)pills.unshift('اليوم '+AD(cd)+' من الدورة');
+ pills.push('🤍 '+dua(ph,cd));
+ if(s.avg)pills.push('محسوبة بمتوسط '+AD(s.L)+' يوماً');
+ $('hero').innerHTML=`<div class="card ${cls}"><div class="lbl">${fmtW(T)}</div><div class="big">${big}</div><div class="lbl">${lbl}</div><div class="msg">${msg}</div>${pills.map(p=>`<span class="pill">${p}</span>`).join('')}</div>`;
+ $('mini').innerHTML=`<div class="ic o"><h3><span class="n">✨</span><span>أهم المواعيد</span></h3>
+ ${row('أيام الخصوبة',fmt(s.fs)+' ← '+fmt(s.fe))}${row('أقوى الأيام',fmt(s.ps)+' ← '+fmt(s.ov))}${row('الدورة القادمة',fmt(s.next))}</div>`;
+}
+const row=(a,b)=>`<div class="row"><span>${a}</span><b>${b}</b></div>`;
+function report(){const s=S;
+ $('rep').innerHTML=row('طول الدورة (من بياناتكم)',dw(s.len))+(s.avg?row('طول الدورة المستخدم (المتوسط)',dw(s.L)):'')+(s.mn!=s.mx?row('مدى الدورة المستخدم في الحساب',AD(s.mn)+' ← '+AD(s.mx)+' يوماً'):'')+
+ row('أيام النزيف',dw(s.bl))+row('آخر نزول للدورة',fmtW(s.d2)+'<br>ينتهي النزيف '+fmt(s.bend))+
+ row('يوم الإباضة المتوقع',fmtW(s.ov)+'<br>اليوم '+AD(s.L-14)+' من الدورة')+
+ row('أقوى الأيام',fmt(s.ps)+' ← '+fmt(s.ov))+row('أيام الخصوبة',fmt(s.fs)+' ← '+fmt(s.fe))+
+ row('الدورة القادمة',s.mn!=s.mx?fmt(s.next1)+' ← '+fmt(s.next2):fmtW(s.next))+row('موعد التحليل',fmtW(s.test))+
+ '<p class="note">هذه تقديرات حسابية للدورة المنتظمة، وليست تشخيصاً طبياً. لو احتجتم، استشيروا طبيبكم.</p>';
+}
+function cal(){
+ const y=Math.floor(calM/12),m=calM%12,first=Date.UTC(y,m,1),n=new Date(Date.UTC(y,m+1,0)).getUTCDate();
+ $('mt').textContent=MON[m]+' '+AD(y);let h=WD.map(w=>`<div class="wd">${SH[WD.indexOf(w)]}</div>`).join('');
+ const off=(new Date(first).getUTCDay()+1)%7;for(let i=0;i<off;i++)h+='<div></div>';
+ for(let d=1;d<=n;d++){const t=Date.UTC(y,m,d);let c='day';
+  if(t>=S.s&&t<=S.bend)c+=' bleed';
+  if(t>=S.fs&&t<=S.fe)c+=' fert';if(t>=S.ps&&t<=S.ov)c+=' peak';
+  if(t==S.ov)c+=' ov';if(t>=S.next1&&t<=S.next2)c+=' per';if(t==S.test)c+=' test';if(t==TODAY)c+=' today';
+  h+=`<div class="${c}">${AD(d)}</div>`}
+ $('grid').innerHTML=h;
+ let tip=S.next1==S.next2?'الدورة القادمة متوقعة يوم '+fmt(S.next2)+' 🌷':'الدورة القادمة متوقعة في الفترة من '+fmt(S.next1)+' لـ '+fmt(S.next2)+' 🌷';
+ tip+=' نزولها أبكر أو أتأخر يومين تلاتة حاجة طبيعية ومتقلقوش منها. لو اتأخرت أكتر من أسبوع عن '+fmt(S.next2)+'، أو التأخير بقى بيتكرر كل شهر، الأفضل استشارة دكتور للاطمئنان.';
+ $('caltip').textContent=tip;
+}
+function fertDays(){
+ const s=S,days=[];
+ for(let t=s.fs;t<=s.fe;t+=DAY){let lv=40,col='#f7a8c2',tg='متوسطة 💗',tc='#a8325a';
+  if(t==s.ov){lv=100;col='#7b2cbf';tg='الأعلى 🥚🌟';tc='#7b2cbf'}
+  else if(t>=s.ps&&t<s.ov){lv=85;col='#d6336c';tg='عالية 🌟';tc='#d6336c'}
+  else if(t>s.ov&&t<=add(s.ov,1)){lv=30}
+  days.push('<div class="cd"><span class="dt">'+fmtW(t)+(t==TODAY?' 📍':'')+'</span><span class="bar"><i style="width:'+lv+'%;background:'+col+'"></i></span><span class="tg" style="color:'+tc+'">'+tg+'</span></div>')}
+ $('fertdays').innerHTML=days.join('')+'<p class="note">الأعمدة تقديرية للمقارنة بين الأيام، مش نسب حمل حقيقية. أعلى فرصة بتكون اليومين اللي قبل التبويض ويوم التبويض.</p><p class="note">دي تقديرات حسابية من بيانات الدورة (تقديرية)، والتبويض ممكن يتقدم أو يتأخر حتى لو الدورة منتظمة. الأيام دي مش وسيلة لمنع الحمل، ولو الدورة غير منتظمة أو اتغيرت عن المعتاد، الأفضل استشارة دكتور.</p>';
+}
+function lbl(len){return len<21?'قصيرة ⚠️':len>35?'طويلة ⚠️':'طبيعية 🌸'}
+function histRender(){
+ $('hl').innerHTML=hist.length?hist.map((h,i)=>`<div class="hist"><span>${fmt(parse(h.d2))}<br><small>دورة ${dw(h.len)} · ${lbl(h.len)}</small></span><button data-i="${i}">حذف</button></div>`).join(''):'<p class="note">لسه ما فيش دورات محفوظة. احفظوا دورتكم من صفحة البيانات.</p>';
+ let t=hist.length>=2?'المتوسط المستخدم الآن: '+dw(Math.round(hist.reduce((a,h)=>a+h.len,0)/hist.length)):(hist.length==1?'احفظوا دورة ثانية ليبدأ حساب المتوسط تلقائياً.':'');
+ const lens=hist.map(h=>h.len),warn=lens.some(l=>l<21||l>35),vary=hist.length>=3&&(Math.max(...lens)-Math.min(...lens))>9;
+ if(warn)t+='<br>في دورة أقصر من ٢١ يوم أو أطول من ٣٥. لو ده بيتكرر، الأفضل كشف عند دكتور للاطمئنان 🌷';
+ else if(vary)t+='<br>في فرق كبير بين أقصر وأطول دورة. لو الاختلاف ده مستمر، استشيروا دكتور للاطمئنان 🌷';
+ $('avgn').innerHTML=t;
+}
+
+const IC=(c,n,t,sub,body)=>`<div class="ic ${c}"><h3><span class="n">${n}</span><span>${t}${sub?'<small>'+sub+'</small>':''}</span></h3>${body}</div>`;
+const cyc=t=>Math.round((t-S.s)/DAY)+1;
+function strip(){const s=S,tot=Math.max(s.next2,s.next)-s.s;
+ const segs=[[s.s,s.bend+DAY,'#ef6351','الدورة'],[s.bend+DAY,s.fs,'#bcdcc4','قبل'],[s.fs,s.ps,'#7bc58f','الخصوبة'],[s.ps,s.ov,'#d6336c','الذروة'],[s.ov,s.ov+DAY,'#7b2cbf','🥚'],[s.ov+DAY,s.fe+DAY,'#7bc58f','خصوبة'],[s.fe+DAY,s.next,'#e8c6d1','انتظار']].filter(x=>x[1]>x[0]);
+ const bar=segs.map(x=>`<div style="flex:${(x[1]-x[0])/DAY};background:${x[2]}">${(x[1]-x[0])/DAY>=3?x[3]:''}</div>`).join('');
+ const todayPos=(TODAY>=s.s&&TODAY<s.next)?`<div style="position:relative;height:16px"><span style="position:absolute;inset-inline-start:${(TODAY-s.s)/(s.next-s.s)*100}%;font-size:14px;transform:translateX(50%)">📍</span></div>`:'';
+ $('strip').innerHTML=IC('g','1','نافذة الخصوبة','أفضل وقت لحدوث الحمل',
+ `<div class="two"><div>من اليوم<b>${AD(cyc(s.fs))}</b>${fmt(s.fs)}</div><div>إلى اليوم<b>${AD(cyc(s.fe))}</b>${fmt(s.fe)}</div></div>
+  <div class="two"><div>أقوى الأيام (قبل الإباضة)<b>${AD(cyc(s.ps))}–${AD(cyc(s.ov))}</b>${fmt(s.ps)} ← ${fmt(s.ov)}</div><div>الإباضة المتوقعة<b>اليوم ${AD(cyc(s.ov))}</b>${fmtW(s.ov)}</div></div>
+  <div class="note" style="margin:6px 0 2px">دورتكم بشكل مبسط (من أول يوم نزيف لحد الدورة القادمة)</div>${todayPos}<div class="strip">${bar}</div>
+  <div class="strip-l"><span>${fmt(s.s)}</span><span>${fmt(s.next)}</span></div>
+  <div class="note">${s.mn!=s.mx?'النافذة أوسع لأن دورتكم بتتغير بين '+AD(s.mn)+' و'+AD(s.mx)+' يوماً.':'محسوبة على دورة '+AD(s.L)+' يوماً.'}</div>`);
+}
+function freq(){const s=S,n=Math.round((s.fe-s.fs)/DAY)+1;let ds=[];for(let t=s.fs;t<=s.fe;t+=2*DAY)ds.push(t);
+ if(ds[ds.length-1]<s.ov)ds.push(s.ov);
+ $('freq').innerHTML=IC('b','2','كم مرة يفضل يكون الجماع؟','محسوب من طول نافذتكم ('+dw(n)+')',
+ `<div class="flag ok"><b>الاختيار الأبسط:</b> كل ٢–٣ أيام طوال الدورة. في نافذتكم ده يعني تقريباً <b>${AD(ds.length)} مرات</b>، مثلاً:<br>${ds.map(fmtW).join('<br>')}</div>
+  <div class="flag ok"><b>لو بتتابعوا الإباضة:</b> يومياً أو كل يومين من <b>${fmt(s.ps)}</b> (يومين قبل الإباضة) لحد <b>${fmt(add(s.ov,1))}</b>.</div>
+  <div class="note">الجماع خارج النافذة مش بيزود الفرص بشكل ملحوظ، وكل ٢–٣ أيام كافي للحفاظ على عدد جيد من الحيوانات المنوية مع تقليل التوتر.</div>`);
+}
+function surv(){const s=S;
+ $('surv').innerHTML=IC('p','3','بقاء الحيوانات المنوية والبويضة','عشان كده التوقيت مهم',
+ `<div class="flag ok">🧬 الحيوانات المنوية ممكن تعيش داخل الجسم لحد <b>٥ أيام</b>: يعني جماع يوم <b>${fmt(add(s.ov,-5))}</b> أو بعده ممكن يوصل للبويضة.</div>
+  <div class="flag ok">🥚 البويضة بتعيش بس <b>١٢–٢٤ ساعة</b> بعد الإباضة المتوقعة (${fmt(s.ov)}).</div>
+  <div class="flag" style="background:#efe7fb;border:1.5px solid #7b4fc2">💡 <b>الخلاصة:</b> الجماع قبل الإباضة أهم من الجماع في يوم الإباضة فقط.</div>`);
+}
+function tbl(){const s=S;let r='';
+ for(let L=21;L<=35;L++){const me=L==s.L;
+  r+=`<tr class="${me?'me':''}"><td>${AD(L)} يوم${me?' ⭐':''}</td><td>اليوم ${AD(L-14)}</td><td>من ${AD(L-17)} إلى ${AD(L-10)}</td></tr>`}
+ const ex=[s.L,s.mn!=s.mx?s.mn:null,s.mx!=s.mn?s.mx:null].filter(x=>x);
+ $('tbl').innerHTML=IC('k','🗓️','كيف تحسبوا أيام التبويض؟','جدول طول الدورة ← يوم الإباضة ← أيام الخصوبة',
+ `<table class="tbl"><tr><th>طول الدورة</th><th>الإباضة المتوقعة (تقريباً)</th><th>فترة الخصوبة (أيام الدورة)</th></tr>${r}</table>
+  <div class="rule">يوم الإباضة = طول الدورة − <b>١٤</b> يوم</div>
+  ${[...new Set(ex)].map(L=>`<div class="flag ok">دورة <b>${dw(L)}</b>: ${AD(L)} − ١٤ = <b>${AD(L-14)}</b> ← الإباضة في اليوم ${AD(L-14)}${L==s.L?' ⭐ <b>(دورتكم المستخدمة في الحساب)</b>: '+fmt(s.ov):''}</div>`).join('')}
+  <div class="note">الصف المظلل ⭐ هو طول دورتكم المحسوب من بياناتكم${s.avg?' (متوسط سجلكم)':''}. للحصول على نتيجة أدق: راقبوا إفرازات عنق الرحم (شفافة ومطاطية)، واستخدموا اختبارات التبويض (LH)، وقيسوا حرارة الجسم الأساسية كل صباح.</div>`);
+}
+function doc(){const s=S,lens=hist.map(h=>h.len).concat(hist.length?[]:[s.len]);const late=TODAY>s.next2?Math.round((TODAY-s.next2)/DAY):0;
+ let f=[];
+ if(s.len<21||s.len>35||s.L<21||s.L>35)f.push('طول دورتكم ('+dw(s.len)+') خارج المعتاد (٢١–٣٥ يوم). الأفضل كشف للاطمئنان.');
+ if(lens.length>=3&&Math.max(...lens)-Math.min(...lens)>9)f.push('في فرق كبير بين أقصر وأطول دورة في سجلكم.');
+ if(s.mx-s.mn>9)f.push('مدى الدورة اللي دخلتوه واسع جداً ('+AD(s.mn)+'–'+AD(s.mx)+').');
+ if(late>=7)f.push('الدورة متأخرة '+dw(late)+' عن آخر موعد متوقع ('+fmt(s.next2)+'). اعملوا اختبار حمل، ولو سلبي وفضلت متأخرة راجعوا الدكتور.');
+ else if(late>0)f.push('الدورة متأخرة '+dw(late)+' عن آخر موعد متوقع. اعملوا اختبار منزلي بعد تأخير كام يوم.');
+ const live=f.length?f.map(x=>`<div class="flag w">⚠️ ${x}</div>`).join(''):'<div class="flag ok">✅ حسب البيانات الحالية مفيش مؤشر يستدعي القلق، والدورة في المعدل المعتاد.</div>';
+ $('doc').innerHTML=IC('k','5','متى تراجعون الطبيب؟','',
+ `<div class="note" style="margin:0 0 6px"><b>حالتكم حسب بياناتكم:</b></div>${live}
+  <div class="two"><div>لو عمر الزوجة أقل من ٣٥<b>١٢ شهراً</b>محاولة بدون حمل</div><div>لو عمرها ٣٥ أو أكتر<b>٦ شهور</b>محاولة بدون حمل</div></div>
+  <div class="note"><b>راجعوا الطبيب مبكراً لو:</b> في مشكلة صحية معروفة عندها أو عند الزوج، الدورة غير منتظمة، أو في تأخر حمل سابق.</div>
+  <div class="note">الملاحظات دي عامة، وتقدروا تعرضوا الدكتور جدول دوراتكم من صفحة السجل.</div>`);
+ const dts=[['تابعوا دورتكم الشهرية (التطبيق ده بيعملها)','الإباضة المتوقعة '+fmt(s.ov)],['احرصوا على الجماع كل ٢–٣ أيام أو يومياً داخل النافذة','النافذة: '+fmt(s.fs)+' ← '+fmt(s.fe)],['ابتعدوا عن التدخين والكحول، وحافظوا على وزن صحي',''],['غذاء متوازن ونشاط بدني مناسب',''],['قللوا التوتر وخدوا وقتكم',''],['راجعوا الطبيب لو لم يحدث حمل خلال الفترة المذكورة','حدث الحمل؟ موعد التحليل '+fmt(s.test)]];
+ $('steps').innerHTML=IC('t','6','قائمة خطوات بسيطة لزيادة فرص الحمل','',`<ul class="ck">${dts.map(x=>`<li><span>${x[0]}${x[1]?'<br><small style="color:var(--mute)">'+x[1]+'</small>':''}</span></li>`).join('')}</ul>`);
+}
+function render(){hero();strip();freq();surv();tbl();doc();report();cal();fertDays();histRender()}
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{document.querySelectorAll('nav button,.view').forEach(x=>x.classList.remove('on'));b.classList.add('on');$('v-'+b.dataset.v).classList.add('on');scrollTo(0,0)});
+const go=v=>document.querySelector(`nav [data-v=${v}]`).click();
+$('calc').onclick=()=>{if(run())go('today')};
+$('save').onclick=()=>{const r=compute();if(r.e){$('err').textContent=r.e;return}
+ if(!hist.some(h=>h.d2==iso(r.d2))){hist.push({d1:iso(r.d1),d2:iso(r.d2),len:r.len,bl:r.bl});hist.sort((a,b)=>a.d2<b.d2?-1:1);localStorage.setItem('bushra_hist',JSON.stringify(hist))}
+ run();go('his')};
+$('hl').onclick=e=>{const i=e.target.dataset.i;if(i===undefined)return;hist.splice(i,1);localStorage.setItem('bushra_hist',JSON.stringify(hist));run()};
+$('rem').onclick=()=>{const r=compute();if(r.e){$('err').textContent=r.e;return}
+ const dt=t=>iso(t).replace(/-/g,'');
+ const ev=(t,sum)=>'BEGIN:VEVENT\r\nUID:bushra-'+dt(t)+'-'+sum.length+'@bushra\r\nDTSTART:'+dt(t)+'T090000\r\nDURATION:PT30M\r\nSUMMARY:'+sum+'\r\nBEGIN:VALARM\r\nTRIGGER:PT0M\r\nACTION:DISPLAY\r\nEND:VALARM\r\nEND:VEVENT';
+ const c=['BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//Bushra//AR//EN\r\nCALSCALE:GREGORIAN',
+  ev(r.fs,'بشرى 🌸 بداية أيام الخصوبة'),ev(r.ps,'بشرى 🌟 أقوى أيام الخصوبة'),ev(r.ov,'بشرى 🥚 يوم الإباضة المتوقع'),
+  ev(r.next,'بشرى 🌷 موعد الدورة المتوقع'),ev(r.test,'بشرى 🤍 موعد التحليل'),'END:VCALENDAR'].join('\r\n');
+ const b=new Blob([c],{type:'text/calendar'}),a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='bushra_reminders.ics';document.body.appendChild(a);a.click();a.remove()};
+$('pv').onclick=()=>{calM--;cal()};$('nx').onclick=()=>{calM++;cal()};
+window.__test=compute;
+run();
+</script>
+<script>if("serviceWorker"in navigator&&location.protocol.startsWith("http")){navigator.serviceWorker.register("sw.js").catch(function(){});}</script>
+</body></html>
